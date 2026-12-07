@@ -1,0 +1,14 @@
+{
+  "name": "Invoices Generator",
+  "short_name": "Invoices",
+  "description": "Free, private, bilingual invoice generator. Preview, export PDF or DOCX, print. No backend.",
+  "start_url": "/en/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "lang": "en",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

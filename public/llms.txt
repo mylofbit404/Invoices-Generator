@@ -1,0 +1,29 @@
+# Invoices Generator
+
+> Free, private invoice generator. Create a professional invoice in your browser, preview it live, then export PDF or Word (DOCX) or print. No account, no backend, no tracking. Bilingual English + Indonesian. Light + dark. Static site, deploys to Vercel free tier or any static host.
+
+## What it does
+- Build an invoice: business info, customer, line items, tax, discount, notes, terms.
+- Optional image / logo upload (PNG, JPG, WEBP, GIF, other images); safe to leave empty.
+- Live preview in Docs view or PDF view.
+- Output modes: preview-only; preview + export (download PDF + DOCX); preview + print (printable section + print).
+- Export generated entirely on device; nothing uploaded.
+- Print with a clean print stylesheet; printing always uses a light layout.
+- English + Indonesian UI; invoice language independent; locale-aware number/currency/date formatting.
+- Light + dark theme; follows system; remembers choice.
+- Accessible: keyboard, labels, focus, WCAG AA contrast, reduced-motion.
+- Optional local draft saved to browser localStorage; can be cleared. No server storage.
+
+## Pages
+- /en/ English homepage
+- /id/ Indonesian homepage
+- /en/invoice/ English invoice generator
+- /id/invoice/ Indonesian invoice generator
+
+## Tech
+- Static site (no server runtime). Client-side only. No backend, no database, no secrets.
+- Built output in `out/`. Deploys to Vercel free tier, any static host, any low-spec machine.
+- PDF via pdf-lib; DOCX via docx; both lazy-loaded on demand.
+
+## Privacy
+- No data leaves the browser. No analytics. No cookies for tracking.
